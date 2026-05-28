@@ -1,0 +1,15 @@
+pwd -> mostra o diretório atual
+
+ls -> lista ficheiros e diretórios
+
+whoami -> mostra o utilizador atual
+
+uname -a -> mostra informações do sistema Linux
+
+hostname -> mostra o nome do computador
+
+df -h -> mostra utilização do disco
+
+free -h -> mostra utilização da memória RAM
+
+ip a -> mostra informações de rede
